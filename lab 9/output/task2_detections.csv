@@ -1,0 +1,71 @@
+image,model,class,confidence
+dog,YOLOv3,dog,0.998
+dog,YOLOv3,bicycle,0.981
+dog,YOLOv3,truck,0.936
+dog,SSD (MobileNet-v1),dog,0.893
+dog,SSD (MobileNet-v1),car,0.787
+dog,SSD (MobileNet-v1),bicycle,0.759
+dog,RetinaNet (ResNet),dog,0.562
+dog,RetinaNet (ResNet),bicycle,0.824
+dog,RetinaNet (ResNet),bicycle,0.606
+dog,RetinaNet (ResNet),car,0.555
+dog,RetinaNet (ResNet),truck,0.653
+eagle,YOLOv3,bird,0.989
+eagle,SSD (MobileNet-v1),bird,0.996
+eagle,RetinaNet (ResNet),bird,0.926
+giraffe,YOLOv3,zebra,0.947
+giraffe,YOLOv3,giraffe,0.996
+giraffe,SSD (MobileNet-v1),zebra,0.992
+giraffe,SSD (MobileNet-v1),giraffe,0.985
+giraffe,SSD (MobileNet-v1),giraffe,0.919
+giraffe,RetinaNet (ResNet),zebra,0.884
+giraffe,RetinaNet (ResNet),giraffe,0.88
+horses,YOLOv3,horse,0.993
+horses,YOLOv3,horse,0.986
+horses,YOLOv3,horse,0.916
+horses,YOLOv3,horse,0.775
+horses,SSD (MobileNet-v1),horse,0.946
+horses,SSD (MobileNet-v1),horse,0.897
+horses,RetinaNet (ResNet),horse,0.782
+horses,RetinaNet (ResNet),horse,0.652
+horses,RetinaNet (ResNet),horse,0.572
+horses,RetinaNet (ResNet),horse,0.528
+kite,YOLOv3,person,0.978
+kite,YOLOv3,person,0.964
+kite,YOLOv3,person,0.882
+kite,YOLOv3,person,0.819
+kite,YOLOv3,person,0.756
+kite,YOLOv3,person,0.674
+kite,YOLOv3,person,0.503
+kite,YOLOv3,kite,0.958
+kite,YOLOv3,kite,0.678
+kite,SSD (MobileNet-v1),person,0.917
+kite,SSD (MobileNet-v1),kite,0.829
+kite,SSD (MobileNet-v1),person,0.779
+kite,SSD (MobileNet-v1),kite,0.77
+kite,SSD (MobileNet-v1),kite,0.756
+kite,SSD (MobileNet-v1),person,0.634
+kite,SSD (MobileNet-v1),kite,0.607
+kite,SSD (MobileNet-v1),person,0.589
+kite,SSD (MobileNet-v1),person,0.512
+kite,SSD (MobileNet-v1),person,0.501
+kite,RetinaNet (ResNet),person,0.822
+kite,RetinaNet (ResNet),person,0.726
+kite,RetinaNet (ResNet),kite,0.893
+messi5,YOLOv3,person,1.0
+messi5,YOLOv3,sports ball,0.999
+messi5,SSD (MobileNet-v1),person,0.915
+messi5,RetinaNet (ResNet),person,0.906
+messi5,RetinaNet (ResNet),person,0.643
+messi5,RetinaNet (ResNet),person,0.526
+messi5,RetinaNet (ResNet),person,0.505
+messi5,RetinaNet (ResNet),sports ball,0.975
+person,YOLOv3,person,1.0
+person,YOLOv3,horse,0.996
+person,YOLOv3,dog,0.994
+person,SSD (MobileNet-v1),person,0.982
+person,SSD (MobileNet-v1),horse,0.954
+person,SSD (MobileNet-v1),dog,0.567
+person,RetinaNet (ResNet),dog,0.882
+person,RetinaNet (ResNet),person,0.947
+person,RetinaNet (ResNet),horse,0.904

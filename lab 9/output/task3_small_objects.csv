@@ -1,0 +1,4 @@
+model,small_objects_detected,small_mean_confidence
+YOLOv3,9,0.8012470536761813
+SSD (MobileNet-v1),10,0.6894930541515351
+RetinaNet (ResNet),3,0.8134142160415649
